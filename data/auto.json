@@ -1,30 +1,30 @@
 {
-  "_updated": "2026-12-04T11:58:48Z",
+  "_updated": "2026-12-07T05:05:25Z",
   "_note": "자동 수집 데이터 (GitHub Actions). 수동 데이터는 manual.json 참조",
   "stocks": {
     "005930.KS": {
       "name": "삼성전자",
       "currency": "KRW",
-      "price": 188800.0,
-      "change": -6.07
+      "price": 186000.0,
+      "change": -1.48
     },
     "000660.KS": {
       "name": "SK하이닉스",
       "currency": "KRW",
-      "price": 1253000.0,
-      "change": -6.28
+      "price": 1235000.0,
+      "change": -1.44
     },
     "MU": {
       "name": "Micron",
       "currency": "USD",
-      "price": 761.1,
-      "change": 5.78
+      "price": 727.08,
+      "change": -4.47
     },
     "5713.T": {
       "name": "Shin-Etsu",
       "currency": "JPY",
-      "price": 6273.0,
-      "change": -5.27
+      "price": 6334.0,
+      "change": 0.97
     },
     "6727.T": {
       "name": "SUMCO",
@@ -34,7 +34,7 @@
     }
   },
   "fx": {
-    "USDKRW": 1320.78,
-    "USDJPY": 161.06
+    "USDKRW": 1314.29,
+    "USDJPY": 160.9
   }
 }
